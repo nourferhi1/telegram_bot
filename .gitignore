@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual env
+venv/
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Big local assets (don’t push raw videos)
+assets/
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.zip
+
+# Token files (if any)
+secrets.json
+
+# Logs
+*.log
